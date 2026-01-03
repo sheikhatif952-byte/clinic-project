@@ -1,0 +1,9 @@
+Patient Name,Doctor Name,Appointment Date,Status,Age,Gender,Duration,Payment
+Ahmed,Dr. Ali,2026-01-01,Completed,30,M,30,Paid
+Ayesha,Dr. Ali,2026-01-01,Missed,25,F,0,Pending
+Bilal,Dr. Khan,2026-01-02,Completed,40,M,45,Paid
+Sara,Dr. Khan,2026-01-02,Upcoming,35,F,30,Pending
+Hamza,Dr. Ahmed,2026-01-03,Completed,50,M,40,Paid
+Zara,Dr. Ahmed,2026-01-03,Missed,28,F,0,Pending
+Ali,Dr. Khan,2026-01-04,Completed,33,M,35,Paid
+Fatima,Dr. Ali,2026-01-04,Upcoming,29,F,30,Paid

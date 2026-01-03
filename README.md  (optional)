@@ -1,0 +1,13 @@
+Clinic Appointment Data Analysis (Extended)
+Project Overview:
+This project analyzes clinic appointment data to understand appointment status, doctor workload, patient demographics, and payment patterns.
+Files:
+- `clinic_analysis_extended.py` → Python code
+- `appointments_extended.csv` → Dataset
+- `clinic_project_report.pdf` → Project report
+- `README.md` → Project description
+How to Run
+1. Open folder in VS Code
+2. Install required libraries: `pip install pandas matplotlib seaborn`
+3. Run code: `python clinic_analysis_extended.py`
+4. Graphs and summary statistics will display
